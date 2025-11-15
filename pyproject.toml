@@ -1,0 +1,19 @@
+[project]
+name = "get-started-with-jax"
+version = "0.1.0"
+description = "JAX tutorials from zero to hero"
+requires-python = ">=3.9"
+dependencies = [
+    "jax[cuda12]>=0.4.0",
+    "jaxlib>=0.4.0",
+    "numpy>=1.24.0",
+    "matplotlib>=3.7.0",
+    "flax>=0.7.0",
+    "optax>=0.1.0",
+    "dm-haiku>=0.0.9",
+    "torch>=2.0.0",
+    "torchvision>=0.15.0",
+    "scikit-learn>=1.3.0",
+    "ipykernel>=6.31.0",
+]
+

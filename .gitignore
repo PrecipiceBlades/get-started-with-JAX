@@ -5,3 +5,8 @@ __pycache__
 # Jupyter notebook checkpoints
 .ipynb_checkpoints
 
+# Virtual environments
+.venv
+venv
+env
+
